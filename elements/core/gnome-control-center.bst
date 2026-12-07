@@ -3,9 +3,14 @@
 kind: meson
 
 sources:
-- kind: tar
-  url: gnome_downloads:gnome-control-center/51/gnome-control-center-51.0.tar.xz
-  ref: c8ca5b6a0ae44fd0d64aac5aa3b79a83c2445095b159a9d13d1c9cc172ac4fb9
+- kind: git_repo
+  url: github:endlessm/gnome-control-center.git
+  track: 257-rebase-g-c-c-51
+  ref: a3a43f1e5360aa1e4909ca168280f6186d68df38
+- kind: git_repo
+  url: gnome:libgnome-volume-control.git
+  directory: subprojects/gvc
+  ref: d2442f455844e5292cb4a74ffc66ecc8d7595a9f
 - kind: git_repo
   url: gnome:libgxdp.git
   directory: subprojects/libgxdp
@@ -55,8 +60,10 @@ depends:
 - freedesktop-sdk.bst:components/modemmanager.bst
 - freedesktop-sdk.bst:components/pwquality.bst
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
+- eos/eos-metrics.bst
 
 variables:
   meson-local: >-
     -Ddocumentation=true
     -Dmalcontent=true
+    -Dsnap=false
