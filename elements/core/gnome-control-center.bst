@@ -66,4 +66,5 @@ variables:
   meson-local: >-
     -Ddocumentation=true
     -Dmalcontent=true
+    -Dprivileged_group=sudo
     -Dsnap=false
