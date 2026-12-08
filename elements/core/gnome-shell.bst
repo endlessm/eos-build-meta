@@ -6,7 +6,7 @@ sources:
 - kind: git_repo
   url: github:endlessm/gnome-shell.git
   track: 236-rebase-gnome-shell-51.0
-  ref: 448110337acaef194cac9113bf6a67c5a5b20188
+  ref: 0c20c2d2df491b245265474f8776c02b41aa26e3
 - kind: git_repo
   url: gnome:libgnome-volume-control.git
   directory: subprojects/gvc
