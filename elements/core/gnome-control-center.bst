@@ -5,7 +5,7 @@ kind: meson
 sources:
 - kind: git_repo
   url: github:endlessm/gnome-control-center.git
-  track: 257-rebase-g-c-c-51
+  track: master
   ref: a3a43f1e5360aa1e4909ca168280f6186d68df38
 - kind: git_repo
   url: gnome:libgnome-volume-control.git
