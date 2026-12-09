@@ -19,7 +19,7 @@ sources:
 - kind: git_repo
   url: github:endlessm/eos-payg.git
   track: master
-  ref: Release_6.0.7-2-ge4c0993ad5748b3728c337d2a42cbae915cf025c
+  ref: 21eef97e1fb2d57c1a21ecb26eec35cbe41bf4af
 - kind: git_module
   path: subprojects/libglnx
   url: gnome:libglnx.git
