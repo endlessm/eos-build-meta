@@ -39,7 +39,7 @@ jobs:
           url: https://vault.endlessos.org
           method: jwt
           path: ghactions
-          role: endlessm-eos-build-meta
+          role: endlessm-eos-build-meta-release
           secrets: |
             secret/ostree-builder/gpg/eoask1 private | OSTREE_BUILDER_GPG_PRIVATE ;
             secret/ostree-builder/ssh private | OSTREE_BUILDER_SSH_PRIVATE ;
