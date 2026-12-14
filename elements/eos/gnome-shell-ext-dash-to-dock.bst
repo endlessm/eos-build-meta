@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:micheleg/dash-to-dock.git
   track: extensions.gnome.org-v*
-  ref: extensions.gnome.org-v101-0-g55489eed868dd42474e383b3fc2f47375de44896
+  ref: extensions.gnome.org-v111-0-g4f3543407fa7a866cb933a114342832a17da6f91
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-make.bst
