@@ -33,7 +33,6 @@ depends:
 # Endless additions to GNOME OS.
 - components/efitools-bin.bst
 - freedesktop-sdk.bst:components/git.bst
-- eos/eos-desktop-extension.bst
 - eos/eos-event-recorder-daemon.bst
 - eos/eos-factory-tools.bst
 - eos/eos-kolibri.bst
