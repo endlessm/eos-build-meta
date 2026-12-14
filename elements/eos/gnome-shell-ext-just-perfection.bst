@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome_gitlab:jrahmatzadeh/just-perfection.git
   track: main
-  ref: 6da92ad9284c2ccb0232dc8f36a9cfef4d2d0eb2
+  ref: 0abc2aba5d2469d91dac1cb445b11f7e2cfaaf24
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-make.bst
