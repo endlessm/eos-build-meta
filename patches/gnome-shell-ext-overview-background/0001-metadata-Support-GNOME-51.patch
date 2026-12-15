@@ -1,0 +1,23 @@
+From 175abac9c5d4cda1f9e76b8446427e5ed45a7eb1 Mon Sep 17 00:00:00 2001
+From: Sunny <yxh9956@gmail.com>
+Date: Mon, 2 Nov 2026 17:36:05 -0500
+Subject: [PATCH] Support GNOME 51
+
+---
+ overviewbackground@github.com.orbitcorrection/metadata.json | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+diff --git a/overviewbackground@github.com.orbitcorrection/metadata.json b/overviewbackground@github.com.orbitcorrection/metadata.json
+index b36c876..2a908d6 100644
+--- a/overviewbackground@github.com.orbitcorrection/metadata.json
++++ b/overviewbackground@github.com.orbitcorrection/metadata.json
+@@ -11,7 +11,8 @@
+     "47",
+     "48",
+     "49",
+-    "50"
++    "50",
++    "51"
+   ],
+   "url": "https://github.com/howbea/overview-background",
+   "uuid": "overviewbackground@github.com.orbitcorrection",

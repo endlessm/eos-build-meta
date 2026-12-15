@@ -4,7 +4,11 @@ sources:
 - kind: git_repo
   url: github:howbea/overview-background.git
   track: main
-  ref: c073d208aba56d1bbb387d67cd14a8bde2c87266
+  ref: 2ba5bb637bd5201a58155ba7b32c314b77a9e66e
+# Declare GNOME Shell 51 support.
+# https://github.com/howbea/Overview-Background/pull/16
+- kind: patch
+  path: patches/gnome-shell-ext-overview-background/0001-metadata-Support-GNOME-51.patch
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-make.bst
