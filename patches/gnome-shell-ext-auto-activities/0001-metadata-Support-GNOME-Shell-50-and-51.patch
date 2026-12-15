@@ -1,0 +1,25 @@
+From fb91eaf14a306b09673fe0ac3b5e22919b2f8502 Mon Sep 17 00:00:00 2001
+From: Jian-Hong Pan <jhp@endlessaccess.org>
+Date: Tue, 15 Dec 2026 15:26:30 +0800
+Subject: [PATCH] Support GNOME Shell 50 and 51
+
+---
+ metadata.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/metadata.json b/metadata.json
+index 86cdcd1..6d9c5db 100644
+--- a/metadata.json
++++ b/metadata.json
+@@ -2,7 +2,7 @@
+   "name": "Auto Activities",
+   "description": "Show activities overview when there are no windows, or hide it when there are new windows.\n\nThis extension is a fork of the Auto Activities extension, its former owner transferred its repository to me.",
+   "uuid": "auto-activities@CleoMenezesJr.github.io",
+-  "shell-version": ["49"],
++  "shell-version": ["49", "50", "51"],
+   "url": "https://github.com/CleoMenezesJr/auto-activities",
+   "original-author": "mi-jan-sena@proton.me",
+   "version-name": "49.0",
+-- 
+2.56.1
+
