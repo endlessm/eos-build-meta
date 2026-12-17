@@ -24,7 +24,7 @@ sources:
 - kind: git_repo
   url: github:endlessm/eos-boot-helper
   track: master
-  ref: 23dfc60d4c54f2d79bb0eaa73a71f7243598ca4c
+  ref: 82757ffd7e095bb6e073deb6fa55b30fcef5023a
 
 public:
   bst:
