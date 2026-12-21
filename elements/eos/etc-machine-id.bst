@@ -25,4 +25,9 @@ public:
       #
       #   - <https://github.com/endlessm/eos-build-meta/issues/95>
       #   - <https://www.freedesktop.org/software/systemd/man/latest/machine-id.html#First%20Boot%20Semantics>.
-      touch $SYSROOT/etc/machine-id
+      #
+      # prepare-image.sh passes the sysroot as the first argument, it is not
+      # provided in the environment.
+      SYSROOT="${1}"
+
+      touch "${SYSROOT}/etc/machine-id"
