@@ -23,8 +23,8 @@ variables:
 sources:
 - kind: git_repo
   url: github:endlessm/eos-boot-helper
-  track: image-boot-lsblk-nodeps
-  ref: 5bfa2ee68a0e729face1ccff39523a6be4fba938
+  track: master
+  ref: 0f6f877904b6f7c9b8370f387e5bd1ac6f741e8d
 
 public:
   bst:
